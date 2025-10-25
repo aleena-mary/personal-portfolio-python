@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Clean, responsive personal portfolio with a Python console-inspired theme." />
+  <meta name="theme-color" content="#0aff99" />
+
+  <title>Aleena Mary Joseph — Portfolio</title>
+
+  <!-- Fonts (techy monospace) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!--
+    Python 3.14-inspired console theme
+    - Dark background / Neon green accents
+    - Minimalist, professional, and playful
+  -->
+
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="logo" href="#home" aria-label="Go to home">
+        <span class="logo-chev">&gt;&gt;</span> aleena<span class="accent">.dev</span>
+      </a>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+        <!-- Sun/Moon icons inline to avoid external deps -->
+        <svg id="iconSun" class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.76 4.84l-1.8-1.79L3.17 4.84l1.79 1.79 1.8-1.79zM1 13h3v-2H1v2zm10 10h2v-3h-2v3zM4.22 19.78l1.79-1.79-1.8-1.79-1.79 1.79 1.8 1.79zM20 13h3v-2h-3v2zm-2.95-8.16l1.79-1.79-1.41-1.41-1.79 1.79 1.41 1.41zM12 6a6 6 0 100 12 6 6 0 000-12zm6.99 11.2l1.8 1.8 1.41-1.41-1.79-1.79-1.42 1.4zM19 24h2v-3h-2v3z"/></svg>
+        <svg id="iconMoon" class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.74 2.01A10 10 0 002.01 12.9c.3 5.28 4.94 9.54 10.23 9.1A10.01 10.01 0 0022 12c0-.36-.02-.71-.06-1.05a1 1 0 00-1.6-.66 6.99 6.99 0 01-9.6-9.6 1 1 0 00-.66-1.6c-.11-.01-.23-.02-.34-.08z"/></svg>
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home" class="home">
+    <section class="hero container reveal" aria-label="Intro">
+      <p class="kicker">Hi, I'm</p>
+      <h1 class="title">Aleena Mary Joseph</h1>
+      <p class="subtitle">I'm a <span id="typedText" class="typed"></span></p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn ghost" href="#contact">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">About</h2>
+      <div class="about-grid">
+        <p>
+          I'm a developer passionate about crafting simple, reliable, and delightful digital products. I enjoy working across the stack, with a soft spot for clean UI and purposeful animations.
+        </p>
+        <ul class="facts">
+          <li><strong>Education:</strong> B.Tech in Computer Science</li>
+          <li><strong>Interests:</strong> UI engineering, data visualization, accessibility</li>
+          <li><strong>Location:</strong> Kochi, India</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section container reveal" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="section-title">Skills</h2>
+      <ul class="skills">
+        <!-- Use data-level to set target percent; animated in JS on reveal -->
+        <li class="skill">
+          <span class="label">Python</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" data-level="90"></span></div>
+          <span class="sr-only">Proficiency: 90%</span>
+        </li>
+        <li class="skill">
+          <span class="label">Flask</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" data-level="85"></span></div>
+          <span class="sr-only">Proficiency: 85%</span>
+        </li>
+        <li class="skill">
+          <span class="label">HTML/CSS</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" data-level="92"></span></div>
+          <span class="sr-only">Proficiency: 92%</span>
+        </li>
+        <li class="skill">
+          <span class="label">JavaScript</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" data-level="80"></span></div>
+          <span class="sr-only">Proficiency: 80%</span>
+        </li>
+        <li class="skill">
+          <span class="label">SQL</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" data-level="75"></span></div>
+          <span class="sr-only">Proficiency: 75%</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section container reveal" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <!-- Project Card Template -->
+        <article class="card">
+          <h3 class="card-title">Portfolio Website</h3>
+          <p class="card-desc">A responsive, accessible portfolio with dark/light mode and subtle animations.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn small ghost" href="https://github.com/aleena-mary" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Flask API Starter</h3>
+          <p class="card-desc">Boilerplate for a clean REST API with auth, testing, and docs.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn small ghost" href="https://github.com/aleena-mary" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Data Viz Toolkit</h3>
+          <p class="card-desc">Reusable charts and dashboards using D3.js and vanilla CSS.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn small ghost" href="https://github.com/aleena-mary" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Open Source Contributions</h3>
+          <p class="card-desc">Bug fixes and features across Python and web libraries.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn small ghost" href="https://github.com/aleena-mary" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section-title">Contact</h2>
+      <form id="contactForm" class="form" novalidate>
+        <div class="grid">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" autocomplete="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label class="full">
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+        </div>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p id="formNote" class="form-note" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="social">
+        <a class="icon-link" href="https://github.com/aleena-mary" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 00-3.79 23.4c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.4-1.34-1.77-1.34-1.77-1.09-.74.08-.72.08-.72 1.2.09 1.83 1.23 1.83 1.23 1.07 1.82 2.8 1.29 3.48.99.11-.78.42-1.29.76-1.59-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.23-3.23-.12-.3-.53-1.51.12-3.15 0 0 1.01-.32 3.3 1.23a11.47 11.47 0 016 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.64.24 2.85.12 3.15.76.85 1.23 1.92 1.23 3.23 0 4.61-2.8 5.62-5.47 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0012 .5z"/></svg>
+        </a>
+        <a class="icon-link" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 21.5H3.56V8.98h3.38V21.5zM5.24 7.47a1.96 1.96 0 110-3.92 1.96 1.96 0 010 3.92zM21.5 21.5h-3.37v-6.07c0-1.45-.03-3.31-2.02-3.31-2.02 0-2.33 1.58-2.33 3.2v6.18h-3.37V8.98h3.24v1.71h.05c.45-.85 1.54-1.74 3.17-1.74 3.39 0 4.01 2.23 4.01 5.12v7.42z"/></svg>
+        </a>
+        <a class="icon-link" href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.26 4.26 0 001.86-2.35 8.52 8.52 0 01-2.7 1.03 4.24 4.24 0 00-7.22 3.87 12.05 12.05 0 01-8.75-4.44 4.24 4.24 0 001.31 5.65 4.21 4.21 0 01-1.92-.53v.05a4.24 4.24 0 003.4 4.15 4.23 4.23 0 01-1.91.07 4.24 4.24 0 003.96 2.94A8.51 8.51 0 012 19.53a12.02 12.02 0 006.52 1.91c7.83 0 12.11-6.48 12.11-12.1l-.01-.55A8.64 8.64 0 0024 6.65c-.73.32-1.53.53-2.36.61h.82z"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aleena Mary Joseph. Built with ❤️ in a Python 3.14-inspired theme.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="noscript">This site works best with JavaScript enabled for animations and theme toggle.</div>
+  </noscript>
+
+  <!-- Scripts -->
+  <script src="./script.js" defer></script>
+</body>
+</html>
